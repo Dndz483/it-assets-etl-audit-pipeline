@@ -2,7 +2,7 @@
 
 # Pipeline ETL y Auditoría de Activos IT
 
-Pipeline automatizado de ingesta, validación de calidad de datos y auditoría en base de datos desarrollado con **Python** y **PostgreSQL**. Diseñado para simular flujos reales de gestión de activos tecnológicos donde los archivos CSV entrantes contienen registros corruptos, duplicados o fuera de política que deben aislarse sin comprometer la integridad de producción.
+Pipeline automatizado de insercion, validación de calidad de datos y auditoría en base de datos desarrollado con **Python** y **PostgreSQL**. Diseñado para simular flujos reales de gestión de activos tecnológicos donde los archivos CSV entrantes contienen registros corruptos, duplicados o fuera de política que deben aislarse sin comprometer la integridad de producción.
 
 ---
 
