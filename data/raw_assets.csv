@@ -1,0 +1,9 @@
+serial_number,asset_type,brand,assigned_location,purchase_cost,status
+SN-BOG-001,Laptop,Lenovo,Sede Norte,1200.50,ACTIVE
+SN-BOG-002,Monitor,Dell,Sede Centro,350.00,ACTIVE
+,Laptop,HP,Sede Norte,980.00,ACTIVE
+SN-BOG-003,Servidor,Dell,Data Center,4500.00,MAINTENANCE
+SN-BOG-004,Switch,Cisco,Sede Sur,-150.00,ACTIVE
+SN-BOG-005,Tablet,Apple,Sede Norte,650.00,PERDIDO
+SN-BOG-001,Laptop,Lenovo,Sede Norte,1200.50,ACTIVE
+SN-BOG-006,Impresora,Epson,Sede Centro,280.00,RETIRED
