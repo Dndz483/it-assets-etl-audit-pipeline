@@ -74,7 +74,7 @@ pip install -r requirements.txt
 Copia `.env.example` a `.env` y completa tus credenciales de PostgreSQL:
 ```env
 DB_HOST=localhost
-DB_PORT=5432
+DB_PORT=Puerto_db
 DB_NAME=it_assets_db
 DB_USER=postgres
 DB_PASSWORD=tu_contraseña
